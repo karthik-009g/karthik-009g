@@ -96,7 +96,7 @@ Python | FastAPI | SQLAlchemy | Docker | Pytest | Playwright
 
 - Integrated **Groq LLM APIs** into a FastAPI/Next.js analytics platform for natural-language queries across **MySQL, PostgreSQL, and MongoDB**
 - Built **10+ reusable Next.js components** for authentication, dashboards, visualization, and export
-- Built a **4-stage LLM workflow visualizer** exposing intent interpretation, query generation, validation, and result synthesis for pipeline-level debugging
+- Built a **6-stage LLM workflow visualizer** exposing intent interpretation, query generation, validation, and result synthesis for pipeline-level debugging
 
 🌐 **Live:** https://ask-data-gilt.vercel.app/
 
@@ -108,9 +108,9 @@ Next.js | FastAPI | Groq | MySQL | PostgreSQL | MongoDB
 
 ## Stack
 
-**Languages & Backend:** Python, SQL, OOP, FastAPI, REST APIs, Pydantic, SQLAlchemy, HTTPX
+**Languages & Backend:** Python, SQL, FastAPI, REST APIs, Pydantic, SQLAlchemy, HTTPX
 
-**LLM & Agents:** LangGraph, tool calling, persistent memory, RAG, structured outputs, prompt engineering, Groq, Gemini
+**LLM & Agents:** LangGraph, RAG, structured outputs, prompt engineering, Groq, Gemini
 
 **Information Retrieval:** Sentence Transformers, embeddings, PostgreSQL FTS, pgvector, HNSW, RRF, cross-encoder reranking
 
@@ -160,7 +160,7 @@ Next.js | FastAPI | Groq | MySQL | PostgreSQL | MongoDB
 📍 Hyderabad, India
 📧 gubbakarthikg@gmail.com
 🔗 https://github.com/karthik-009g
-🔗 https://www.linkedin.com/in/karthik-gubba-521114288
+🔗 https://www.linkedin.com/in/karthik-gubba-ml/
 
 ---
 
